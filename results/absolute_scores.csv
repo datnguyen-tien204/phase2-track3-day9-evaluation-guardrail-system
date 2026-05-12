@@ -1,0 +1,11 @@
+id,question,accuracy,relevance,conciseness,helpfulness,overall
+j001,Doanh thu VinTech năm 2023 là bao nhiêu?,4,4,4,4,4.0
+j002,VinCloud có bao nhiêu gói dịch vụ?,4,4,4,4,4.0
+j003,Thời gian phản hồi support P1 của VinTech là bao lâu?,5,5,5,5,5.0
+j004,VinTech có hỗ trợ ngôn ngữ lập trình nào?,4,4,4,4,4.0
+j005,Chính sách backup dữ liệu của VinTech như thế nào?,4,4,4,4,4.0
+j006,VinTech được thành lập năm nào?,1,1,1,1,1.0
+j007,Tỷ lệ nhân viên Engineering tại VinTech là bao nhiêu?,4,4,4,4,4.0
+j008,Phí hoàn tiền sau 30 ngày của VinTech là bao nhiêu?,4,4,4,4,4.0
+j009,VinTech có kế hoạch IPO không?,4,4,4,4,4.0
+j010,VinAI Platform hỗ trợ những framework nào?,4,4,4,4,4.0

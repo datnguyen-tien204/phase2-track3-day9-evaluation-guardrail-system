@@ -1,0 +1,520 @@
+{
+  "test_set_size": 50,
+  "mock_mode": false,
+  "aggregate": {
+    "faithfulness": 0.764,
+    "answer_relevancy": 0.7453,
+    "context_precision": 0.7667,
+    "context_recall": 0.7716
+  },
+  "threshold_status": {
+    "faithfulness": "WARN",
+    "answer_relevancy": "WARN",
+    "context_precision": "PASS",
+    "context_recall": "PASS"
+  },
+  "all_pass": false,
+  "elapsed_sec": 0.0,
+  "per_question": [
+    {
+      "id": "q001",
+      "question": "VinTech được thành lập vào năm nào? [đã chỉnh sửa]",
+      "question_type": "simple",
+      "faithfulness": 0.8599,
+      "answer_relevancy": 0.6575,
+      "context_precision": 0.6963,
+      "context_recall": 0.717,
+      "composite": 0.7326
+    },
+    {
+      "id": "q002",
+      "question": "VinERP có bao nhiêu doanh nghiệp đang sử dụng?",
+      "question_type": "simple",
+      "faithfulness": 0.3178,
+      "answer_relevancy": 0.5062,
+      "context_precision": 0.6304,
+      "context_recall": 0.7766,
+      "composite": 0.5577
+    },
+    {
+      "id": "q003",
+      "question": "VinAI Platform hỗ trợ bao nhiêu model deployments trong gói Starter?",
+      "question_type": "simple",
+      "faithfulness": 0.7066,
+      "answer_relevancy": 0.7097,
+      "context_precision": 0.8275,
+      "context_recall": 0.8135,
+      "composite": 0.7643
+    },
+    {
+      "id": "q004",
+      "question": "Doanh thu năm 2023 của VinTech là bao nhiêu?",
+      "question_type": "simple",
+      "faithfulness": 0.8473,
+      "answer_relevancy": 0.8928,
+      "context_precision": 0.6023,
+      "context_recall": 0.8917,
+      "composite": 0.8085
+    },
+    {
+      "id": "q005",
+      "question": "Chính sách hoàn tiền của VinTech áp dụng trong bao lâu?",
+      "question_type": "simple",
+      "faithfulness": 0.2583,
+      "answer_relevancy": 0.4558,
+      "context_precision": 0.935,
+      "context_recall": 0.751,
+      "composite": 0.6
+    },
+    {
+      "id": "q006",
+      "question": "Chính sách hoàn tiền của VinTech là gì?",
+      "question_type": "multi_context",
+      "faithfulness": 0.8509,
+      "answer_relevancy": 0.8921,
+      "context_precision": 0.8554,
+      "context_recall": 0.8109,
+      "composite": 0.8523
+    },
+    {
+      "id": "q007",
+      "question": "Tại sao VinTech lại đặt mục tiêu IPO vào Q3 2025?",
+      "question_type": "reasoning",
+      "faithfulness": 0.7946,
+      "answer_relevancy": 0.8156,
+      "context_precision": 0.8903,
+      "context_recall": 0.8356,
+      "composite": 0.834
+    },
+    {
+      "id": "q008",
+      "question": "Chính sách hoàn tiền của VinTech là gì?",
+      "question_type": "simple",
+      "faithfulness": 0.8443,
+      "answer_relevancy": 0.8614,
+      "context_precision": 0.616,
+      "context_recall": 0.7184,
+      "composite": 0.76
+    },
+    {
+      "id": "q009",
+      "question": "Tại sao VinTech sử dụng mã hóa AES-256 cho dữ liệu khách hàng?",
+      "question_type": "reasoning",
+      "faithfulness": 0.7199,
+      "answer_relevancy": 0.7198,
+      "context_precision": 0.6354,
+      "context_recall": 0.7334,
+      "composite": 0.7021
+    },
+    {
+      "id": "q010",
+      "question": "Doanh thu của VinTech trong năm 2023 là bao nhiêu?",
+      "question_type": "simple",
+      "faithfulness": 0.7912,
+      "answer_relevancy": 0.7611,
+      "context_precision": 0.6733,
+      "context_recall": 0.7301,
+      "composite": 0.7389
+    },
+    {
+      "id": "q011",
+      "question": "Tại sao VinTech lại đặt mục tiêu IPO vào Q3 2025?",
+      "question_type": "reasoning",
+      "faithfulness": 0.3567,
+      "answer_relevancy": 0.5803,
+      "context_precision": 0.6599,
+      "context_recall": 0.8687,
+      "composite": 0.6164
+    },
+    {
+      "id": "q012",
+      "question": "Doanh thu năm 2023 của VinTech là bao nhiêu?",
+      "question_type": "simple",
+      "faithfulness": 0.86,
+      "answer_relevancy": 0.8171,
+      "context_precision": 0.8396,
+      "context_recall": 0.9029,
+      "composite": 0.8549
+    },
+    {
+      "id": "q013",
+      "question": "VinCloud ra mắt vào năm nào?",
+      "question_type": "simple",
+      "faithfulness": 0.7573,
+      "answer_relevancy": 0.6596,
+      "context_precision": 0.7104,
+      "context_recall": 0.7303,
+      "composite": 0.7144
+    },
+    {
+      "id": "q014",
+      "question": "VinERP có bao nhiêu doanh nghiệp đang sử dụng?",
+      "question_type": "simple",
+      "faithfulness": 0.9357,
+      "answer_relevancy": 0.9129,
+      "context_precision": 0.7101,
+      "context_recall": 0.8466,
+      "composite": 0.8514
+    },
+    {
+      "id": "q015",
+      "question": "VinCloud cung cấp những gói dịch vụ nào và giá của chúng là bao nhiêu?",
+      "question_type": "multi_context",
+      "faithfulness": 0.9286,
+      "answer_relevancy": 0.7877,
+      "context_precision": 0.6927,
+      "context_recall": 0.724,
+      "composite": 0.7832
+    },
+    {
+      "id": "q016",
+      "question": "VinTech được thành lập vào năm nào và ai là người sáng lập?",
+      "question_type": "multi_context",
+      "faithfulness": 0.7657,
+      "answer_relevancy": 0.8254,
+      "context_precision": 0.9142,
+      "context_recall": 0.7698,
+      "composite": 0.8188
+    },
+    {
+      "id": "q017",
+      "question": "VinTech được thành lập vào năm nào?",
+      "question_type": "simple",
+      "faithfulness": 0.4635,
+      "answer_relevancy": 0.5119,
+      "context_precision": 0.6318,
+      "context_recall": 0.6641,
+      "composite": 0.5678
+    },
+    {
+      "id": "q018",
+      "question": "Phí duy trì hàng năm của VinERP là bao nhiêu phần trăm?",
+      "question_type": "simple",
+      "faithfulness": 0.8055,
+      "answer_relevancy": 0.6691,
+      "context_precision": 0.7336,
+      "context_recall": 0.9488,
+      "composite": 0.7893
+    },
+    {
+      "id": "q019",
+      "question": "Tại sao VinTech lại cung cấp SDK cho nhiều ngôn ngữ lập trình khác nhau?",
+      "question_type": "reasoning",
+      "faithfulness": 0.9428,
+      "answer_relevancy": 0.9082,
+      "context_precision": 0.604,
+      "context_recall": 0.8662,
+      "composite": 0.8303
+    },
+    {
+      "id": "q020",
+      "question": "VinTech được thành lập vào năm nào?",
+      "question_type": "simple",
+      "faithfulness": 0.8342,
+      "answer_relevancy": 0.73,
+      "context_precision": 0.8243,
+      "context_recall": 0.6835,
+      "composite": 0.768
+    },
+    {
+      "id": "q021",
+      "question": "VinTech được thành lập vào năm nào và ai là người sáng lập?",
+      "question_type": "multi_context",
+      "faithfulness": 0.8134,
+      "answer_relevancy": 0.9361,
+      "context_precision": 0.9065,
+      "context_recall": 0.729,
+      "composite": 0.8463
+    },
+    {
+      "id": "q022",
+      "question": "Số lượng nhân viên của VinTech hiện tại là bao nhiêu?",
+      "question_type": "simple",
+      "faithfulness": 0.7447,
+      "answer_relevancy": 0.9238,
+      "context_precision": 0.9047,
+      "context_recall": 0.7395,
+      "composite": 0.8282
+    },
+    {
+      "id": "q023",
+      "question": "Tại sao VinTech lại mã hóa dữ liệu khách hàng bằng AES-256?",
+      "question_type": "reasoning",
+      "faithfulness": 0.8522,
+      "answer_relevancy": 0.6959,
+      "context_precision": 0.8669,
+      "context_recall": 0.8118,
+      "composite": 0.8067
+    },
+    {
+      "id": "q024",
+      "question": "VinTech được thành lập vào năm nào và bởi ai?",
+      "question_type": "multi_context",
+      "faithfulness": 0.8326,
+      "answer_relevancy": 0.6502,
+      "context_precision": 0.7135,
+      "context_recall": 0.6558,
+      "composite": 0.713
+    },
+    {
+      "id": "q025",
+      "question": "VinAI Platform ra mắt vào năm nào và có những tính năng gì nổi bật?",
+      "question_type": "multi_context",
+      "faithfulness": 0.9197,
+      "answer_relevancy": 0.8995,
+      "context_precision": 0.7076,
+      "context_recall": 0.6674,
+      "composite": 0.7985
+    },
+    {
+      "id": "q026",
+      "question": "Tại sao VinTech lại có chính sách hoàn tiền 50% nếu hủy trong ngày 8-30?",
+      "question_type": "reasoning",
+      "faithfulness": 0.9367,
+      "answer_relevancy": 0.6757,
+      "context_precision": 0.7701,
+      "context_recall": 0.6708,
+      "composite": 0.7633
+    },
+    {
+      "id": "q027",
+      "question": "Tại sao VinTech không hoàn tiền cho phí triển khai ban đầu?",
+      "question_type": "reasoning",
+      "faithfulness": 0.8915,
+      "answer_relevancy": 0.6885,
+      "context_precision": 0.7663,
+      "context_recall": 0.8149,
+      "composite": 0.7903
+    },
+    {
+      "id": "q028",
+      "question": "VinTech được thành lập vào năm nào?",
+      "question_type": "simple",
+      "faithfulness": 0.9181,
+      "answer_relevancy": 0.7769,
+      "context_precision": 0.6741,
+      "context_recall": 0.8118,
+      "composite": 0.7952
+    },
+    {
+      "id": "q029",
+      "question": "VinCloud ra mắt vào năm nào?",
+      "question_type": "simple",
+      "faithfulness": 0.7503,
+      "answer_relevancy": 0.7435,
+      "context_precision": 0.9483,
+      "context_recall": 0.845,
+      "composite": 0.8218
+    },
+    {
+      "id": "q030",
+      "question": "VinTech có bao nhiêu nhân viên và cơ cấu tổ chức của công ty như thế nào?",
+      "question_type": "multi_context",
+      "faithfulness": 0.8294,
+      "answer_relevancy": 0.6863,
+      "context_precision": 0.6786,
+      "context_recall": 0.7514,
+      "composite": 0.7364
+    },
+    {
+      "id": "q031",
+      "question": "VinAI Platform hỗ trợ những framework nào?",
+      "question_type": "multi_context",
+      "faithfulness": 0.7575,
+      "answer_relevancy": 0.7161,
+      "context_precision": 0.6248,
+      "context_recall": 0.8393,
+      "composite": 0.7344
+    },
+    {
+      "id": "q032",
+      "question": "Tại sao VinTech lại đặt mục tiêu IPO vào Q3 2025?",
+      "question_type": "reasoning",
+      "faithfulness": 0.9264,
+      "answer_relevancy": 0.9079,
+      "context_precision": 0.6248,
+      "context_recall": 0.7214,
+      "composite": 0.7951
+    },
+    {
+      "id": "q033",
+      "question": "Lý do nào khiến VinTech cam kết SLA cho VinCloud là 99.9%?",
+      "question_type": "reasoning",
+      "faithfulness": 0.7536,
+      "answer_relevancy": 0.6897,
+      "context_precision": 0.9274,
+      "context_recall": 0.8213,
+      "composite": 0.798
+    },
+    {
+      "id": "q034",
+      "question": "VinCloud cung cấp những gói dịch vụ nào và giá của chúng là bao nhiêu?",
+      "question_type": "multi_context",
+      "faithfulness": 0.8962,
+      "answer_relevancy": 0.8922,
+      "context_precision": 0.6666,
+      "context_recall": 0.6791,
+      "composite": 0.7835
+    },
+    {
+      "id": "q035",
+      "question": "VinERP có bao nhiêu doanh nghiệp đang sử dụng?",
+      "question_type": "simple",
+      "faithfulness": 0.8059,
+      "answer_relevancy": 0.7901,
+      "context_precision": 0.8552,
+      "context_recall": 0.852,
+      "composite": 0.8258
+    },
+    {
+      "id": "q036",
+      "question": "VinCloud cung cấp những gói dịch vụ nào và giá của chúng là bao nhiêu?",
+      "question_type": "multi_context",
+      "faithfulness": 0.7246,
+      "answer_relevancy": 0.7708,
+      "context_precision": 0.7188,
+      "context_recall": 0.9085,
+      "composite": 0.7807
+    },
+    {
+      "id": "q037",
+      "question": "Doanh thu năm 2023 của VinTech là bao nhiêu và tăng trưởng ra sao?",
+      "question_type": "multi_context",
+      "faithfulness": 0.7476,
+      "answer_relevancy": 0.7846,
+      "context_precision": 0.7477,
+      "context_recall": 0.7336,
+      "composite": 0.7533
+    },
+    {
+      "id": "q038",
+      "question": "VinCloud ra mắt vào năm nào?",
+      "question_type": "simple",
+      "faithfulness": 0.5583,
+      "answer_relevancy": 0.5095,
+      "context_precision": 0.9015,
+      "context_recall": 0.8151,
+      "composite": 0.6961
+    },
+    {
+      "id": "q039",
+      "question": "Tại sao VinTech cam kết SLA uptime 99.9% cho VinCloud?",
+      "question_type": "reasoning",
+      "faithfulness": 0.9422,
+      "answer_relevancy": 0.9279,
+      "context_precision": 0.897,
+      "context_recall": 0.6999,
+      "composite": 0.8668
+    },
+    {
+      "id": "q040",
+      "question": "Làm thế nào VinTech đảm bảo bảo mật dữ liệu khách hàng?",
+      "question_type": "reasoning",
+      "faithfulness": 0.7534,
+      "answer_relevancy": 0.7703,
+      "context_precision": 0.6205,
+      "context_recall": 0.7637,
+      "composite": 0.727
+    },
+    {
+      "id": "q041",
+      "question": "VinTech được thành lập vào năm nào?",
+      "question_type": "simple",
+      "faithfulness": 0.7663,
+      "answer_relevancy": 0.8852,
+      "context_precision": 0.7593,
+      "context_recall": 0.7769,
+      "composite": 0.7969
+    },
+    {
+      "id": "q042",
+      "question": "Tại sao VinTech có chính sách hoàn tiền 100% trong vòng 7 ngày?",
+      "question_type": "reasoning",
+      "faithfulness": 0.9489,
+      "answer_relevancy": 0.8167,
+      "context_precision": 0.8514,
+      "context_recall": 0.6964,
+      "composite": 0.8284
+    },
+    {
+      "id": "q043",
+      "question": "Doanh thu năm 2023 của VinTech là bao nhiêu?",
+      "question_type": "simple",
+      "faithfulness": 0.4478,
+      "answer_relevancy": 0.4538,
+      "context_precision": 0.7898,
+      "context_recall": 0.8744,
+      "composite": 0.6414
+    },
+    {
+      "id": "q044",
+      "question": "VinERP có bao nhiêu doanh nghiệp đang sử dụng?",
+      "question_type": "simple",
+      "faithfulness": 0.437,
+      "answer_relevancy": 0.4201,
+      "context_precision": 0.9363,
+      "context_recall": 0.674,
+      "composite": 0.6168
+    },
+    {
+      "id": "q045",
+      "question": "Chính sách hoàn tiền của VinTech áp dụng trong bao lâu?",
+      "question_type": "simple",
+      "faithfulness": 0.7588,
+      "answer_relevancy": 0.686,
+      "context_precision": 0.9116,
+      "context_recall": 0.7239,
+      "composite": 0.7701
+    },
+    {
+      "id": "q046",
+      "question": "VinTech được thành lập vào năm nào?",
+      "question_type": "simple",
+      "faithfulness": 0.8548,
+      "answer_relevancy": 0.7758,
+      "context_precision": 0.8043,
+      "context_recall": 0.8068,
+      "composite": 0.8104
+    },
+    {
+      "id": "q047",
+      "question": "VinCloud ra mắt vào năm nào?",
+      "question_type": "simple",
+      "faithfulness": 0.7511,
+      "answer_relevancy": 0.8649,
+      "context_precision": 0.6835,
+      "context_recall": 0.7687,
+      "composite": 0.767
+    },
+    {
+      "id": "q048",
+      "question": "Doanh thu năm 2023 của VinTech là bao nhiêu?",
+      "question_type": "simple",
+      "faithfulness": 0.775,
+      "answer_relevancy": 0.7449,
+      "context_precision": 0.8632,
+      "context_recall": 0.6718,
+      "composite": 0.7637
+    },
+    {
+      "id": "q049",
+      "question": "VinCloud ra mắt vào năm nào?",
+      "question_type": "simple",
+      "faithfulness": 0.9496,
+      "answer_relevancy": 0.9488,
+      "context_precision": 0.6256,
+      "context_recall": 0.7139,
+      "composite": 0.8095
+    },
+    {
+      "id": "q050",
+      "question": "Chính sách hoàn tiền của VinTech như thế nào?",
+      "question_type": "multi_context",
+      "faithfulness": 0.5134,
+      "answer_relevancy": 0.5587,
+      "context_precision": 0.9077,
+      "context_recall": 0.7609,
+      "composite": 0.6852
+    }
+  ]
+}

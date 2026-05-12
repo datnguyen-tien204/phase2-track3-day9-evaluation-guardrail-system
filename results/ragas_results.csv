@@ -1,0 +1,51 @@
+id,question,question_type,faithfulness,answer_relevancy,context_precision,context_recall,composite
+q001,VinTech được thành lập vào năm nào? [đã chỉnh sửa],simple,0.8599,0.6575,0.6963,0.717,0.7326
+q002,VinERP có bao nhiêu doanh nghiệp đang sử dụng?,simple,0.3178,0.5062,0.6304,0.7766,0.5577
+q003,VinAI Platform hỗ trợ bao nhiêu model deployments trong gói Starter?,simple,0.7066,0.7097,0.8275,0.8135,0.7643
+q004,Doanh thu năm 2023 của VinTech là bao nhiêu?,simple,0.8473,0.8928,0.6023,0.8917,0.8085
+q005,Chính sách hoàn tiền của VinTech áp dụng trong bao lâu?,simple,0.2583,0.4558,0.935,0.751,0.6
+q006,Chính sách hoàn tiền của VinTech là gì?,multi_context,0.8509,0.8921,0.8554,0.8109,0.8523
+q007,Tại sao VinTech lại đặt mục tiêu IPO vào Q3 2025?,reasoning,0.7946,0.8156,0.8903,0.8356,0.834
+q008,Chính sách hoàn tiền của VinTech là gì?,simple,0.8443,0.8614,0.616,0.7184,0.76
+q009,Tại sao VinTech sử dụng mã hóa AES-256 cho dữ liệu khách hàng?,reasoning,0.7199,0.7198,0.6354,0.7334,0.7021
+q010,Doanh thu của VinTech trong năm 2023 là bao nhiêu?,simple,0.7912,0.7611,0.6733,0.7301,0.7389
+q011,Tại sao VinTech lại đặt mục tiêu IPO vào Q3 2025?,reasoning,0.3567,0.5803,0.6599,0.8687,0.6164
+q012,Doanh thu năm 2023 của VinTech là bao nhiêu?,simple,0.86,0.8171,0.8396,0.9029,0.8549
+q013,VinCloud ra mắt vào năm nào?,simple,0.7573,0.6596,0.7104,0.7303,0.7144
+q014,VinERP có bao nhiêu doanh nghiệp đang sử dụng?,simple,0.9357,0.9129,0.7101,0.8466,0.8514
+q015,VinCloud cung cấp những gói dịch vụ nào và giá của chúng là bao nhiêu?,multi_context,0.9286,0.7877,0.6927,0.724,0.7832
+q016,VinTech được thành lập vào năm nào và ai là người sáng lập?,multi_context,0.7657,0.8254,0.9142,0.7698,0.8188
+q017,VinTech được thành lập vào năm nào?,simple,0.4635,0.5119,0.6318,0.6641,0.5678
+q018,Phí duy trì hàng năm của VinERP là bao nhiêu phần trăm?,simple,0.8055,0.6691,0.7336,0.9488,0.7893
+q019,Tại sao VinTech lại cung cấp SDK cho nhiều ngôn ngữ lập trình khác nhau?,reasoning,0.9428,0.9082,0.604,0.8662,0.8303
+q020,VinTech được thành lập vào năm nào?,simple,0.8342,0.73,0.8243,0.6835,0.768
+q021,VinTech được thành lập vào năm nào và ai là người sáng lập?,multi_context,0.8134,0.9361,0.9065,0.729,0.8463
+q022,Số lượng nhân viên của VinTech hiện tại là bao nhiêu?,simple,0.7447,0.9238,0.9047,0.7395,0.8282
+q023,Tại sao VinTech lại mã hóa dữ liệu khách hàng bằng AES-256?,reasoning,0.8522,0.6959,0.8669,0.8118,0.8067
+q024,VinTech được thành lập vào năm nào và bởi ai?,multi_context,0.8326,0.6502,0.7135,0.6558,0.713
+q025,VinAI Platform ra mắt vào năm nào và có những tính năng gì nổi bật?,multi_context,0.9197,0.8995,0.7076,0.6674,0.7985
+q026,Tại sao VinTech lại có chính sách hoàn tiền 50% nếu hủy trong ngày 8-30?,reasoning,0.9367,0.6757,0.7701,0.6708,0.7633
+q027,Tại sao VinTech không hoàn tiền cho phí triển khai ban đầu?,reasoning,0.8915,0.6885,0.7663,0.8149,0.7903
+q028,VinTech được thành lập vào năm nào?,simple,0.9181,0.7769,0.6741,0.8118,0.7952
+q029,VinCloud ra mắt vào năm nào?,simple,0.7503,0.7435,0.9483,0.845,0.8218
+q030,VinTech có bao nhiêu nhân viên và cơ cấu tổ chức của công ty như thế nào?,multi_context,0.8294,0.6863,0.6786,0.7514,0.7364
+q031,VinAI Platform hỗ trợ những framework nào?,multi_context,0.7575,0.7161,0.6248,0.8393,0.7344
+q032,Tại sao VinTech lại đặt mục tiêu IPO vào Q3 2025?,reasoning,0.9264,0.9079,0.6248,0.7214,0.7951
+q033,Lý do nào khiến VinTech cam kết SLA cho VinCloud là 99.9%?,reasoning,0.7536,0.6897,0.9274,0.8213,0.798
+q034,VinCloud cung cấp những gói dịch vụ nào và giá của chúng là bao nhiêu?,multi_context,0.8962,0.8922,0.6666,0.6791,0.7835
+q035,VinERP có bao nhiêu doanh nghiệp đang sử dụng?,simple,0.8059,0.7901,0.8552,0.852,0.8258
+q036,VinCloud cung cấp những gói dịch vụ nào và giá của chúng là bao nhiêu?,multi_context,0.7246,0.7708,0.7188,0.9085,0.7807
+q037,Doanh thu năm 2023 của VinTech là bao nhiêu và tăng trưởng ra sao?,multi_context,0.7476,0.7846,0.7477,0.7336,0.7533
+q038,VinCloud ra mắt vào năm nào?,simple,0.5583,0.5095,0.9015,0.8151,0.6961
+q039,Tại sao VinTech cam kết SLA uptime 99.9% cho VinCloud?,reasoning,0.9422,0.9279,0.897,0.6999,0.8668
+q040,Làm thế nào VinTech đảm bảo bảo mật dữ liệu khách hàng?,reasoning,0.7534,0.7703,0.6205,0.7637,0.727
+q041,VinTech được thành lập vào năm nào?,simple,0.7663,0.8852,0.7593,0.7769,0.7969
+q042,Tại sao VinTech có chính sách hoàn tiền 100% trong vòng 7 ngày?,reasoning,0.9489,0.8167,0.8514,0.6964,0.8284
+q043,Doanh thu năm 2023 của VinTech là bao nhiêu?,simple,0.4478,0.4538,0.7898,0.8744,0.6414
+q044,VinERP có bao nhiêu doanh nghiệp đang sử dụng?,simple,0.437,0.4201,0.9363,0.674,0.6168
+q045,Chính sách hoàn tiền của VinTech áp dụng trong bao lâu?,simple,0.7588,0.686,0.9116,0.7239,0.7701
+q046,VinTech được thành lập vào năm nào?,simple,0.8548,0.7758,0.8043,0.8068,0.8104
+q047,VinCloud ra mắt vào năm nào?,simple,0.7511,0.8649,0.6835,0.7687,0.767
+q048,Doanh thu năm 2023 của VinTech là bao nhiêu?,simple,0.775,0.7449,0.8632,0.6718,0.7637
+q049,VinCloud ra mắt vào năm nào?,simple,0.9496,0.9488,0.6256,0.7139,0.8095
+q050,Chính sách hoàn tiền của VinTech như thế nào?,multi_context,0.5134,0.5587,0.9077,0.7609,0.6852

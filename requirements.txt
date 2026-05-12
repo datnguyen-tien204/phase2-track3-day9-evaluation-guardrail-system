@@ -1,0 +1,43 @@
+# ─────────────────────────────────────────────────────────────
+# Lab 24 — RAGAS, LLM-as-Judge & Guardrails
+# ─────────────────────────────────────────────────────────────
+
+# Core
+python-dotenv>=1.0.0
+
+# ── Phase A: RAGAS ──────────────────────────────────────────
+# Real mode (MOCK_MODE=false):
+# ragas>=0.1.21
+# datasets>=2.18.0
+# langchain-openai>=0.1.0
+# openai>=1.30.0
+
+# ── Phase B: LLM-as-Judge ───────────────────────────────────
+# Real mode: openai>=1.30.0 (already above)
+
+# ── Phase C: Guardrails ─────────────────────────────────────
+# PII redaction (optional Presidio NER layer):
+# presidio-analyzer>=2.2.355
+# presidio-anonymizer>=2.2.355
+# spacy>=3.7.0
+# Optional: download spaCy model → python -m spacy download en_core_web_lg
+
+# Topic embedding validator (optional):
+# sentence-transformers>=2.7.0
+
+# NLI hallucination check (optional, real mode):
+# transformers>=4.41.0
+# torch>=2.1.0
+
+# ── Testing ─────────────────────────────────────────────────
+pytest>=8.0.0
+
+# ─────────────────────────────────────────────────────────────
+# QUICK START (MOCK mode — no API key needed):
+#   pip install python-dotenv pytest
+#
+# FULL INSTALL (real mode):
+#   pip install python-dotenv ragas datasets langchain-openai openai \
+#               presidio-analyzer presidio-anonymizer spacy \
+#               sentence-transformers transformers torch pytest
+# ─────────────────────────────────────────────────────────────

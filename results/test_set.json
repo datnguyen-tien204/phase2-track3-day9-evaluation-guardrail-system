@@ -1,0 +1,568 @@
+[
+  {
+    "question_type": "simple",
+    "question": "VinTech được thành lập vào năm nào? [đã chỉnh sửa]",
+    "answer": "2010",
+    "answer_bad": "2012",
+    "contexts": [
+      "Tổng Quan Công Ty VinTech: VinTech là công ty công nghệ hàng đầu Việt Nam, được thành lập năm 2010 tại Hà Nội bởi ông Nguyễn Văn Minh. VinTech hiện có hơn 5.000 nhân viên và văn phòng tại Hà Nội, TP.HCM và Đà Nẵng. Doanh thu năm 2023 đạt 2.500 tỷ VND, tăng 25% so với năm 2022. Công ty chuyên cung cấp các giải pháp cloud, AI và phần mềm doanh nghiệp."
+    ],
+    "ground_truth": "2010",
+    "id": "q001"
+  },
+  {
+    "question_type": "simple",
+    "question": "VinERP có bao nhiêu doanh nghiệp đang sử dụng?",
+    "answer": "300",
+    "answer_bad": "500",
+    "contexts": [
+      "Phần Mềm VinERP: Hiện có 300 doanh nghiệp sử dụng VinERP, trong đó 50 doanh nghiệp FDI."
+    ],
+    "ground_truth": "300",
+    "id": "q002"
+  },
+  {
+    "question_type": "simple",
+    "question": "VinAI Platform hỗ trợ bao nhiêu model deployments trong gói Starter?",
+    "answer": "10 model deployments",
+    "answer_bad": "5 model deployments",
+    "contexts": [
+      "Nền Tảng VinAI Platform: VinAI Platform là bộ công cụ AI/ML do VinTech phát triển, ra mắt năm 2021."
+    ],
+    "ground_truth": "10 model deployments",
+    "id": "q003"
+  },
+  {
+    "question_type": "simple",
+    "question": "Doanh thu năm 2023 của VinTech là bao nhiêu?",
+    "answer": "2.500 tỷ VND",
+    "answer_bad": "2.000 tỷ VND",
+    "contexts": [
+      "Tài Chính và Đầu Tư 2023: Năm 2023, VinTech đạt doanh thu 2.500 tỷ VND (tăng 25% YoY)."
+    ],
+    "ground_truth": "2.500 tỷ VND",
+    "id": "q004"
+  },
+  {
+    "question_type": "simple",
+    "question": "Chính sách hoàn tiền của VinTech áp dụng trong bao lâu?",
+    "answer": "30 ngày",
+    "answer_bad": "60 ngày",
+    "contexts": [
+      "Chính Sách Hoàn Tiền: Không hoàn tiền sau 30 ngày."
+    ],
+    "ground_truth": "30 ngày",
+    "id": "q005"
+  },
+  {
+    "question_type": "multi_context",
+    "question": "Chính sách hoàn tiền của VinTech là gì?",
+    "answer": "Hoàn 100% nếu hủy trong vòng 7 ngày, 50% nếu hủy trong ngày 8-30.",
+    "answer_bad": "Hoàn 100% nếu hủy trong vòng 14 ngày, 50% nếu hủy trong ngày 15-30.",
+    "contexts": [
+      "Chính Sách Hoàn Tiền: VinTech áp dụng chính sách hoàn tiền như sau: Hoàn 100% nếu hủy trong vòng 7 ngày kể từ ngày kích hoạt (chưa sử dụng). Hoàn 50% nếu hủy trong ngày 8-30 (pro-rated theo ngày thực tế sử dụng).",
+      "Không hoàn tiền sau 30 ngày."
+    ],
+    "ground_truth": "Hoàn 100% nếu hủy trong vòng 7 ngày, 50% nếu hủy trong ngày 8-30.",
+    "id": "q006"
+  },
+  {
+    "question_type": "reasoning",
+    "question": "Tại sao VinTech lại đặt mục tiêu IPO vào Q3 2025?",
+    "answer": "Để huy động vốn cho sự phát triển và mở rộng kinh doanh.",
+    "answer_bad": "Để giảm chi phí hoạt động.",
+    "contexts": [
+      "VinTech là công ty công nghệ hàng đầu Việt Nam, được thành lập năm 2010 tại Hà Nội bởi ông Nguyễn Văn Minh",
+      "Doanh thu năm 2023 đạt 2.500 tỷ VND, tăng 25% so với năm 2022."
+    ],
+    "ground_truth": "VinTech đặt mục tiêu IPO trên HoSE vào Q3 2025 để huy động vốn cho sự phát triển và mở rộng kinh doanh.",
+    "id": "q007"
+  },
+  {
+    "question_type": "simple",
+    "question": "Chính sách hoàn tiền của VinTech là gì?",
+    "answer": "Hoàn 100% nếu hủy trong vòng 7 ngày",
+    "answer_bad": "Hoàn 75% nếu hủy trong vòng 15 ngày",
+    "contexts": [
+      "Chính Sách Hoàn Tiền: VinTech áp dụng chính sách hoàn tiền như sau: Hoàn 100% nếu hủy trong vòng 7 ngày kể từ ngày kích hoạt (chưa sử dụng)."
+    ],
+    "ground_truth": "Hoàn 100% nếu hủy trong vòng 7 ngày",
+    "id": "q008"
+  },
+  {
+    "question_type": "reasoning",
+    "question": "Tại sao VinTech sử dụng mã hóa AES-256 cho dữ liệu khách hàng?",
+    "answer": "Để bảo vệ thông tin cá nhân khỏi các mối đe dọa.",
+    "answer_bad": "Để tăng tốc độ truyền tải dữ liệu.",
+    "contexts": [
+      "VinTech tuân thủ Nghị định 13/2023/NĐ-CP về bảo vệ dữ liệu cá nhân tại Việt Nam; Dữ liệu khách hàng được mã hóa AES-256 khi lưu trữ và TLS 1.3 khi truyền tải."
+    ],
+    "ground_truth": "VinTech sử dụng mã hóa AES-256 cho dữ liệu khách hàng để bảo vệ thông tin cá nhân khỏi các mối đe dọa.",
+    "id": "q009"
+  },
+  {
+    "question_type": "simple",
+    "question": "Doanh thu của VinTech trong năm 2023 là bao nhiêu?",
+    "answer": "2.500 tỷ VND",
+    "answer_bad": "2.000 tỷ VND",
+    "contexts": [
+      "Tài Chính và Đầu Tư 2023: Năm 2023, VinTech đạt doanh thu 2.500 tỷ VND (tăng 25% YoY)."
+    ],
+    "ground_truth": "2.500 tỷ VND",
+    "id": "q010"
+  },
+  {
+    "question_type": "reasoning",
+    "question": "Tại sao VinTech lại đặt mục tiêu IPO vào Q3 2025?",
+    "answer": "Để tăng vốn và mở rộng quy mô hoạt động.",
+    "answer_bad": "Để giảm chi phí hoạt động.",
+    "contexts": [
+      "VinTech là công ty công nghệ hàng đầu Việt Nam, được thành lập năm 2010 tại Hà Nội bởi ông Nguyễn Văn Minh",
+      "Doanh thu năm 2023 đạt 2.500 tỷ VND, tăng 25% so với năm 2022."
+    ],
+    "ground_truth": "VinTech đặt mục tiêu IPO trên HoSE vào Q3 2025 để tăng vốn và mở rộng quy mô hoạt động.",
+    "id": "q011"
+  },
+  {
+    "question_type": "simple",
+    "question": "Doanh thu năm 2023 của VinTech là bao nhiêu?",
+    "answer": "2.500 tỷ VND",
+    "answer_bad": "2.000 tỷ VND",
+    "contexts": [
+      "Tài Chính và Đầu Tư 2023: Năm 2023, VinTech đạt doanh thu 2.500 tỷ VND (tăng 25% YoY)."
+    ],
+    "ground_truth": "2.500 tỷ VND",
+    "id": "q012"
+  },
+  {
+    "question_type": "simple",
+    "question": "VinCloud ra mắt vào năm nào?",
+    "answer": "2018",
+    "answer_bad": "2020",
+    "contexts": [
+      "Sản Phẩm VinCloud: VinCloud là nền tảng điện toán đám mây của VinTech, ra mắt năm 2018."
+    ],
+    "ground_truth": "2018",
+    "id": "q013"
+  },
+  {
+    "question_type": "simple",
+    "question": "VinERP có bao nhiêu doanh nghiệp đang sử dụng?",
+    "answer": "300 doanh nghiệp",
+    "answer_bad": "500 doanh nghiệp",
+    "contexts": [
+      "Phần Mềm VinERP: Hiện có 300 doanh nghiệp sử dụng VinERP, trong đó 50 doanh nghiệp FDI."
+    ],
+    "ground_truth": "300 doanh nghiệp",
+    "id": "q014"
+  },
+  {
+    "question_type": "multi_context",
+    "question": "VinCloud cung cấp những gói dịch vụ nào và giá của chúng là bao nhiêu?",
+    "answer": "VinCloud cung cấp 3 gói dịch vụ: Basic (500.000 VND/tháng), Pro (2.000.000 VND/tháng), và Enterprise (liên hệ báo giá).",
+    "answer_bad": "VinCloud cung cấp 3 gói dịch vụ: Basic (300.000 VND/tháng), Pro (1.500.000 VND/tháng), và Enterprise (liên hệ báo giá).",
+    "contexts": [
+      "Sản Phẩm VinCloud: VinCloud là nền tảng điện toán đám mây của VinTech, ra mắt năm 2018. VinCloud cung cấp 3 gói dịch vụ: Basic (500.000 VND/tháng, 10 vCPU, 20GB RAM), Pro (2.000.000 VND/tháng, 40 vCPU, 80GB RAM), và Enterprise (liên hệ báo giá, không giới hạn).",
+      "Uptime cam kết 99.9% theo SLA."
+    ],
+    "ground_truth": "VinCloud cung cấp 3 gói dịch vụ: Basic (500.000 VND/tháng), Pro (2.000.000 VND/tháng), và Enterprise (liên hệ báo giá).",
+    "id": "q015"
+  },
+  {
+    "question_type": "multi_context",
+    "question": "VinTech được thành lập vào năm nào và ai là người sáng lập?",
+    "answer": "VinTech được thành lập vào năm 2010 bởi ông Nguyễn Văn Minh.",
+    "answer_bad": "VinTech được thành lập vào năm 2015 bởi ông Nguyễn Văn Minh.",
+    "contexts": [
+      "Tổng Quan Công Ty VinTech: VinTech là công ty công nghệ hàng đầu Việt Nam, được thành lập năm 2010 tại Hà Nội bởi ông Nguyễn Văn Minh.",
+      "VinTech hiện có hơn 5.000 nhân viên và văn phòng tại Hà Nội, TP.HCM và Đà Nẵng."
+    ],
+    "ground_truth": "VinTech được thành lập vào năm 2010 bởi ông Nguyễn Văn Minh.",
+    "id": "q016"
+  },
+  {
+    "question_type": "simple",
+    "question": "VinTech được thành lập vào năm nào?",
+    "answer": "2010",
+    "answer_bad": "2012",
+    "contexts": [
+      "Tổng Quan Công Ty VinTech: VinTech là công ty công nghệ hàng đầu Việt Nam, được thành lập năm 2010 tại Hà Nội bởi ông Nguyễn Văn Minh."
+    ],
+    "ground_truth": "2010",
+    "id": "q017"
+  },
+  {
+    "question_type": "simple",
+    "question": "Phí duy trì hàng năm của VinERP là bao nhiêu phần trăm?",
+    "answer": "15%",
+    "answer_bad": "10%",
+    "contexts": [
+      "Phần Mềm VinERP: Phí duy trì hàng năm 15% giá triển khai."
+    ],
+    "ground_truth": "15%",
+    "id": "q018"
+  },
+  {
+    "question_type": "reasoning",
+    "question": "Tại sao VinTech lại cung cấp SDK cho nhiều ngôn ngữ lập trình khác nhau?",
+    "answer": "Để tăng khả năng cạnh tranh trên thị trường.",
+    "answer_bad": "VinTech cung cấp REST API v2.0 cho tất cả sản phẩm.",
+    "contexts": [
+      "SDK hỗ trợ: Python, Node.js, Java, Go."
+    ],
+    "ground_truth": "VinTech cung cấp SDK cho nhiều ngôn ngữ lập trình khác nhau để đáp ứng nhu cầu đa dạng của khách hàng và phát triển sản phẩm dễ dàng hơn.",
+    "id": "q019"
+  },
+  {
+    "question_type": "simple",
+    "question": "VinTech được thành lập vào năm nào?",
+    "answer": "2010",
+    "answer_bad": "2012",
+    "contexts": [
+      "Tổng Quan Công Ty VinTech: VinTech là công ty công nghệ hàng đầu Việt Nam, được thành lập năm 2010 tại Hà Nội bởi ông Nguyễn Văn Minh."
+    ],
+    "ground_truth": "2010",
+    "id": "q020"
+  },
+  {
+    "question_type": "multi_context",
+    "question": "VinTech được thành lập vào năm nào và ai là người sáng lập?",
+    "answer": "VinTech được thành lập năm 2010 bởi ông Nguyễn Văn Minh.",
+    "answer_bad": "VinTech được thành lập năm 2015 bởi ông Nguyễn Văn Minh.",
+    "contexts": [
+      "Tổng Quan Công Ty VinTech: VinTech là công ty công nghệ hàng đầu Việt Nam, được thành lập năm 2010 tại Hà Nội bởi ông Nguyễn Văn Minh.",
+      "VinTech hiện có hơn 5.000 nhân viên và văn phòng tại Hà Nội, TP.HCM và Đà Nẵng."
+    ],
+    "ground_truth": "VinTech được thành lập năm 2010 bởi ông Nguyễn Văn Minh.",
+    "id": "q021"
+  },
+  {
+    "question_type": "simple",
+    "question": "Số lượng nhân viên của VinTech hiện tại là bao nhiêu?",
+    "answer": "5.000",
+    "answer_bad": "4.000",
+    "contexts": [
+      "Nhân Sự và Văn Hóa Công Ty: VinTech có 5.000 nhân viên tính đến Q4 2023."
+    ],
+    "ground_truth": "5.000",
+    "id": "q022"
+  },
+  {
+    "question_type": "reasoning",
+    "question": "Tại sao VinTech lại mã hóa dữ liệu khách hàng bằng AES-256?",
+    "answer": "Để tiết kiệm chi phí lưu trữ.",
+    "answer_bad": "VinTech tuân thủ Nghị định 13/2023/NĐ-CP về bảo vệ dữ liệu cá nhân tại Việt Nam.",
+    "contexts": [
+      "Dữ liệu khách hàng được mã hóa AES-256 khi lưu trữ và TLS 1.3 khi truyền tải."
+    ],
+    "ground_truth": "VinTech mã hóa dữ liệu khách hàng bằng AES-256 để bảo vệ thông tin cá nhân và tuân thủ quy định pháp luật.",
+    "id": "q023"
+  },
+  {
+    "question_type": "multi_context",
+    "question": "VinTech được thành lập vào năm nào và bởi ai?",
+    "answer": "VinTech được thành lập năm 2010 bởi ông Nguyễn Văn Minh",
+    "answer_bad": "VinTech được thành lập năm 2015 bởi ông Nguyễn Văn Minh",
+    "contexts": [
+      "Tổng Quan Công Ty VinTech: VinTech là công ty công nghệ hàng đầu Việt Nam, được thành lập năm 2010 tại Hà Nội bởi ông Nguyễn Văn Minh.",
+      "VinTech hiện có hơn 5.000 nhân viên và văn phòng tại Hà Nội, TP.HCM và Đà Nẵng."
+    ],
+    "ground_truth": "VinTech được thành lập năm 2010 bởi ông Nguyễn Văn Minh.",
+    "id": "q024"
+  },
+  {
+    "question_type": "multi_context",
+    "question": "VinAI Platform ra mắt vào năm nào và có những tính năng gì nổi bật?",
+    "answer": "VinAI Platform ra mắt năm 2021 và hỗ trợ training model, deployment và monitoring tự động.",
+    "answer_bad": "VinAI Platform ra mắt năm 2020 và chỉ hỗ trợ training model.",
+    "contexts": [
+      "Nền Tảng VinAI Platform: VinAI Platform là bộ công cụ AI/ML do VinTech phát triển, ra mắt năm 2021. Nền tảng hỗ trợ training model, deployment và monitoring tự động.",
+      "Giá khởi điểm 3.000.000 VND/tháng cho gói Starter (10 model deployments)."
+    ],
+    "ground_truth": "VinAI Platform ra mắt năm 2021 và hỗ trợ training model, deployment và monitoring tự động.",
+    "id": "q025"
+  },
+  {
+    "question_type": "reasoning",
+    "question": "Tại sao VinTech lại có chính sách hoàn tiền 50% nếu hủy trong ngày 8-30?",
+    "answer": "Để khuyến khích khách hàng tiếp tục sử dụng dịch vụ.",
+    "answer_bad": "Để tăng doanh thu ngắn hạn.",
+    "contexts": [
+      "VinTech áp dụng chính sách hoàn tiền như sau: Hoàn 100% nếu hủy trong vòng 7 ngày; Hoàn 50% nếu hủy trong ngày 8-30; Không hoàn tiền sau 30 ngày."
+    ],
+    "ground_truth": "VinTech có chính sách hoàn tiền 50% nếu hủy trong ngày 8-30 để khuyến khích khách hàng tiếp tục sử dụng dịch vụ.",
+    "id": "q026"
+  },
+  {
+    "question_type": "reasoning",
+    "question": "Tại sao VinTech không hoàn tiền cho phí triển khai ban đầu?",
+    "answer": "Bởi vì đó là chi phí không thể hoàn lại theo chính sách.",
+    "answer_bad": "Bởi vì công ty không có đủ tài chính.",
+    "contexts": [
+      "VinTech áp dụng chính sách hoàn tiền như sau: Hoàn 100% nếu hủy trong vòng 7 ngày; Không hoàn tiền sau 30 ngày; Phí triển khai ban đầu không được hoàn."
+    ],
+    "ground_truth": "VinTech không hoàn tiền cho phí triển khai ban đầu vì đó là chi phí không thể hoàn lại theo chính sách.",
+    "id": "q027"
+  },
+  {
+    "question_type": "simple",
+    "question": "VinTech được thành lập vào năm nào?",
+    "answer": "2010",
+    "answer_bad": "2012",
+    "contexts": [
+      "Tổng Quan Công Ty VinTech: VinTech là công ty công nghệ hàng đầu Việt Nam, được thành lập năm 2010 tại Hà Nội bởi ông Nguyễn Văn Minh."
+    ],
+    "ground_truth": "2010",
+    "id": "q028"
+  },
+  {
+    "question_type": "simple",
+    "question": "VinCloud ra mắt vào năm nào?",
+    "answer": "2018",
+    "answer_bad": "2019",
+    "contexts": [
+      "Sản Phẩm VinCloud: VinCloud là nền tảng điện toán đám mây của VinTech, ra mắt năm 2018."
+    ],
+    "ground_truth": "2018",
+    "id": "q029"
+  },
+  {
+    "question_type": "multi_context",
+    "question": "VinTech có bao nhiêu nhân viên và cơ cấu tổ chức của công ty như thế nào?",
+    "answer": "VinTech có 5.000 nhân viên, trong đó 60% là Engineering.",
+    "answer_bad": "VinTech có 4.000 nhân viên, trong đó 50% là Engineering.",
+    "contexts": [
+      "Nhân Sự và Văn Hóa Công Ty: VinTech có 5.000 nhân viên tính đến Q4 2023. Cơ cấu: Engineering 60%, Sales & Marketing 20%, Operations 15%, C-Suite/Management 5%.",
+      "Phúc lợi bao gồm: BHYT tư nhân cao cấp, 15 ngày phép năm."
+    ],
+    "ground_truth": "VinTech có 5.000 nhân viên, trong đó 60% là Engineering.",
+    "id": "q030"
+  },
+  {
+    "question_type": "multi_context",
+    "question": "VinAI Platform hỗ trợ những framework nào?",
+    "answer": "VinAI Platform tích hợp với PyTorch, TensorFlow và scikit-learn.",
+    "answer_bad": "VinAI Platform tích hợp với Keras và Caffe.",
+    "contexts": [
+      "Nền Tảng VinAI Platform: VinAI Platform là bộ công cụ AI/ML do VinTech phát triển, ra mắt năm 2021. Nền tảng hỗ trợ training model, deployment và monitoring tự động.",
+      "Hiện tích hợp với các framework phổ biến: PyTorch, TensorFlow, scikit-learn."
+    ],
+    "ground_truth": "VinAI Platform tích hợp với PyTorch, TensorFlow và scikit-learn.",
+    "id": "q031"
+  },
+  {
+    "question_type": "reasoning",
+    "question": "Tại sao VinTech lại đặt mục tiêu IPO vào Q3 2025?",
+    "answer": "Để huy động vốn và mở rộng quy mô hoạt động.",
+    "answer_bad": "Để giảm chi phí hoạt động.",
+    "contexts": [
+      "VinTech là công ty công nghệ hàng đầu Việt Nam, được thành lập năm 2010 tại Hà Nội bởi ông Nguyễn Văn Minh",
+      "Doanh thu năm 2023 đạt 2.500 tỷ VND, tăng 25% so với năm 2022."
+    ],
+    "ground_truth": "VinTech đặt mục tiêu IPO trên HoSE vào Q3 2025 để huy động vốn và mở rộng quy mô hoạt động.",
+    "id": "q032"
+  },
+  {
+    "question_type": "reasoning",
+    "question": "Lý do nào khiến VinTech cam kết SLA cho VinCloud là 99.9%?",
+    "answer": "Để thu hút nhiều khách hàng hơn.",
+    "answer_bad": "VinTech cam kết SLA như sau: VinCloud uptime 99.9% (downtime tối đa 8.76 giờ/năm).",
+    "contexts": [
+      "Nếu uptime dưới 99.9%, khách hàng được bồi thường: 99.0-99.9% → 10% phí tháng; 95.0-99.0% → 25% phí tháng; dưới 95.0% → 50% phí tháng."
+    ],
+    "ground_truth": "VinTech cam kết SLA cho VinCloud là 99.9% để đảm bảo chất lượng dịch vụ cho khách hàng.",
+    "id": "q033"
+  },
+  {
+    "question_type": "multi_context",
+    "question": "VinCloud cung cấp những gói dịch vụ nào và giá của chúng là bao nhiêu?",
+    "answer": "VinCloud cung cấp 3 gói dịch vụ: Basic (500.000 VND/tháng), Pro (2.000.000 VND/tháng), và Enterprise (liên hệ báo giá).",
+    "answer_bad": "VinCloud cung cấp 2 gói dịch vụ: Basic (300.000 VND/tháng) và Pro (1.500.000 VND/tháng).",
+    "contexts": [
+      "Sản Phẩm VinCloud: VinCloud là nền tảng điện toán đám mây của VinTech, ra mắt năm 2018. VinCloud cung cấp 3 gói dịch vụ: Basic (500.000 VND/tháng, 10 vCPU, 20GB RAM), Pro (2.000.000 VND/tháng, 40 vCPU, 80GB RAM), và Enterprise (liên hệ báo giá, không giới hạn).",
+      "Hiện có hơn 1.200 doanh nghiệp đang sử dụng VinCloud."
+    ],
+    "ground_truth": "VinCloud cung cấp 3 gói dịch vụ: Basic (500.000 VND/tháng), Pro (2.000.000 VND/tháng), và Enterprise (liên hệ báo giá).",
+    "id": "q034"
+  },
+  {
+    "question_type": "simple",
+    "question": "VinERP có bao nhiêu doanh nghiệp đang sử dụng?",
+    "answer": "300 doanh nghiệp",
+    "answer_bad": "500 doanh nghiệp",
+    "contexts": [
+      "Phần Mềm VinERP: VinERP là giải pháp quản trị doanh nghiệp toàn diện của VinTech. Hiện có 300 doanh nghiệp sử dụng VinERP, trong đó 50 doanh nghiệp FDI."
+    ],
+    "ground_truth": "300 doanh nghiệp",
+    "id": "q035"
+  },
+  {
+    "question_type": "multi_context",
+    "question": "VinCloud cung cấp những gói dịch vụ nào và giá của chúng là bao nhiêu?",
+    "answer": "VinCloud cung cấp 3 gói dịch vụ: Basic (500.000 VND/tháng), Pro (2.000.000 VND/tháng), và Enterprise (liên hệ báo giá)",
+    "answer_bad": "VinCloud cung cấp 2 gói dịch vụ: Basic (300.000 VND/tháng) và Pro (1.500.000 VND/tháng)",
+    "contexts": [
+      "Sản Phẩm VinCloud: VinCloud là nền tảng điện toán đám mây của VinTech, ra mắt năm 2018. VinCloud cung cấp 3 gói dịch vụ: Basic (500.000 VND/tháng, 10 vCPU, 20GB RAM), Pro (2.000.000 VND/tháng, 40 vCPU, 80GB RAM), và Enterprise (liên hệ báo giá, không giới hạn).",
+      "Hiện có hơn 1.200 doanh nghiệp đang sử dụng VinCloud."
+    ],
+    "ground_truth": "VinCloud cung cấp 3 gói dịch vụ: Basic (500.000 VND/tháng), Pro (2.000.000 VND/tháng), và Enterprise (liên hệ báo giá).",
+    "id": "q036"
+  },
+  {
+    "question_type": "multi_context",
+    "question": "Doanh thu năm 2023 của VinTech là bao nhiêu và tăng trưởng ra sao?",
+    "answer": "Doanh thu năm 2023 đạt 2.500 tỷ VND, tăng 25% so với năm 2022.",
+    "answer_bad": "Doanh thu năm 2023 đạt 3.000 tỷ VND, tăng 30% so với năm 2022.",
+    "contexts": [
+      "Tài Chính và Đầu Tư 2023: Năm 2023, VinTech đạt doanh thu 2.500 tỷ VND (tăng 25% YoY).",
+      "Lợi nhuận sau thuế 375 tỷ VND (biên lợi nhuận 15%)."
+    ],
+    "ground_truth": "Doanh thu năm 2023 đạt 2.500 tỷ VND, tăng 25% so với năm 2022.",
+    "id": "q037"
+  },
+  {
+    "question_type": "simple",
+    "question": "VinCloud ra mắt vào năm nào?",
+    "answer": "2018",
+    "answer_bad": "2019",
+    "contexts": [
+      "Sản Phẩm VinCloud: VinCloud là nền tảng điện toán đám mây của VinTech, ra mắt năm 2018."
+    ],
+    "ground_truth": "2018",
+    "id": "q038"
+  },
+  {
+    "question_type": "reasoning",
+    "question": "Tại sao VinTech cam kết SLA uptime 99.9% cho VinCloud?",
+    "answer": "Để đảm bảo sự tin cậy và hài lòng của khách hàng.",
+    "answer_bad": "Để giảm chi phí bảo trì.",
+    "contexts": [
+      "VinTech cam kết SLA như sau: VinCloud uptime 99.9% (downtime tối đa 8.76 giờ/năm); Nếu uptime dưới 99.9%, khách hàng được bồi thường."
+    ],
+    "ground_truth": "VinTech cam kết SLA uptime 99.9% cho VinCloud để đảm bảo sự tin cậy và hài lòng của khách hàng.",
+    "id": "q039"
+  },
+  {
+    "question_type": "reasoning",
+    "question": "Làm thế nào VinTech đảm bảo bảo mật dữ liệu khách hàng?",
+    "answer": "Bằng cách mã hóa dữ liệu và không bán cho bên thứ ba.",
+    "answer_bad": "Bằng cách chỉ sử dụng mật khẩu mạnh.",
+    "contexts": [
+      "VinTech tuân thủ Nghị định 13/2023/NĐ-CP về bảo vệ dữ liệu cá nhân tại Việt Nam",
+      "Dữ liệu khách hàng được mã hóa AES-256 khi lưu trữ và TLS 1.3 khi truyền tải."
+    ],
+    "ground_truth": "VinTech đảm bảo bảo mật dữ liệu khách hàng bằng cách mã hóa dữ liệu và không bán cho bên thứ ba.",
+    "id": "q040"
+  },
+  {
+    "question_type": "simple",
+    "question": "VinTech được thành lập vào năm nào?",
+    "answer": "2010",
+    "answer_bad": "2012",
+    "contexts": [
+      "Tổng Quan Công Ty VinTech: VinTech là công ty công nghệ hàng đầu Việt Nam, được thành lập năm 2010 tại Hà Nội bởi ông Nguyễn Văn Minh."
+    ],
+    "ground_truth": "2010",
+    "id": "q041"
+  },
+  {
+    "question_type": "reasoning",
+    "question": "Tại sao VinTech có chính sách hoàn tiền 100% trong vòng 7 ngày?",
+    "answer": "Để giảm thiểu rủi ro cho khách hàng.",
+    "answer_bad": "VinTech áp dụng chính sách hoàn tiền như sau: Hoàn 100% nếu hủy trong vòng 7 ngày kể từ ngày kích hoạt (chưa sử dụng).",
+    "contexts": [
+      "Hoàn 50% nếu hủy trong ngày 8-30 (pro-rated theo ngày thực tế sử dụng)."
+    ],
+    "ground_truth": "VinTech có chính sách hoàn tiền 100% trong vòng 7 ngày để tạo sự tin tưởng và hài lòng cho khách hàng.",
+    "id": "q042"
+  },
+  {
+    "question_type": "simple",
+    "question": "Doanh thu năm 2023 của VinTech là bao nhiêu?",
+    "answer": "2.500 tỷ VND",
+    "answer_bad": "2.000 tỷ VND",
+    "contexts": [
+      "Tài Chính và Đầu Tư 2023: Năm 2023, VinTech đạt doanh thu 2.500 tỷ VND (tăng 25% YoY)."
+    ],
+    "ground_truth": "2.500 tỷ VND",
+    "id": "q043"
+  },
+  {
+    "question_type": "simple",
+    "question": "VinERP có bao nhiêu doanh nghiệp đang sử dụng?",
+    "answer": "300 doanh nghiệp",
+    "answer_bad": "500 doanh nghiệp",
+    "contexts": [
+      "Phần Mềm VinERP: Hiện có 300 doanh nghiệp sử dụng VinERP, trong đó 50 doanh nghiệp FDI."
+    ],
+    "ground_truth": "300 doanh nghiệp",
+    "id": "q044"
+  },
+  {
+    "question_type": "simple",
+    "question": "Chính sách hoàn tiền của VinTech áp dụng trong bao lâu?",
+    "answer": "30 ngày",
+    "answer_bad": "60 ngày",
+    "contexts": [
+      "Chính Sách Hoàn Tiền: VinTech áp dụng chính sách hoàn tiền như sau: Hoàn 100% nếu hủy trong vòng 7 ngày kể từ ngày kích hoạt (chưa sử dụng). Không hoàn tiền sau 30 ngày."
+    ],
+    "ground_truth": "30 ngày",
+    "id": "q045"
+  },
+  {
+    "question_type": "simple",
+    "question": "VinTech được thành lập vào năm nào?",
+    "answer": "2010",
+    "answer_bad": "2012",
+    "contexts": [
+      "Tổng Quan Công Ty VinTech: VinTech là công ty công nghệ hàng đầu Việt Nam, được thành lập năm 2010 tại Hà Nội bởi ông Nguyễn Văn Minh."
+    ],
+    "ground_truth": "2010",
+    "id": "q046"
+  },
+  {
+    "question_type": "simple",
+    "question": "VinCloud ra mắt vào năm nào?",
+    "answer": "2018",
+    "answer_bad": "2019",
+    "contexts": [
+      "Sản Phẩm VinCloud: VinCloud là nền tảng điện toán đám mây của VinTech, ra mắt năm 2018."
+    ],
+    "ground_truth": "2018",
+    "id": "q047"
+  },
+  {
+    "question_type": "simple",
+    "question": "Doanh thu năm 2023 của VinTech là bao nhiêu?",
+    "answer": "2.500 tỷ VND",
+    "answer_bad": "2.000 tỷ VND",
+    "contexts": [
+      "Tài Chính và Đầu Tư 2023: Năm 2023, VinTech đạt doanh thu 2.500 tỷ VND (tăng 25% YoY)."
+    ],
+    "ground_truth": "2.500 tỷ VND",
+    "id": "q048"
+  },
+  {
+    "question_type": "simple",
+    "question": "VinCloud ra mắt vào năm nào?",
+    "answer": "2018",
+    "answer_bad": "2020",
+    "contexts": [
+      "Sản Phẩm VinCloud: VinCloud là nền tảng điện toán đám mây của VinTech, ra mắt năm 2018."
+    ],
+    "ground_truth": "2018",
+    "id": "q049"
+  },
+  {
+    "question_type": "multi_context",
+    "question": "Chính sách hoàn tiền của VinTech như thế nào?",
+    "answer": "VinTech hoàn 100% nếu hủy trong vòng 7 ngày và 50% nếu hủy trong ngày 8-30.",
+    "answer_bad": "VinTech hoàn 100% nếu hủy trong vòng 14 ngày và 50% nếu hủy trong ngày 8-20.",
+    "contexts": [
+      "Chính Sách Hoàn Tiền: VinTech áp dụng chính sách hoàn tiền như sau: Hoàn 100% nếu hủy trong vòng 7 ngày kể từ ngày kích hoạt (chưa sử dụng). Hoàn 50% nếu hủy trong ngày 8-30 (pro-rated theo ngày thực tế sử dụng).",
+      "Không hoàn tiền sau 30 ngày."
+    ],
+    "ground_truth": "VinTech hoàn 100% nếu hủy trong vòng 7 ngày và 50% nếu hủy trong ngày 8-30.",
+    "id": "q050"
+  }
+]

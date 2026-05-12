@@ -1,0 +1,54 @@
+============================================================
+PHASE A: RAGAS FAILURE ANALYSIS REPORT
+============================================================
+
+📊 AGGREGATE SCORES:
+  ⚠️  faithfulness              0.7640  [WARN]
+  ⚠️  answer_relevancy          0.7453  [WARN]
+  ✅ context_precision         0.7667  [PASS]
+  ✅ context_recall            0.7716  [PASS]
+
+🔴 BOTTOM QUESTIONS (lowest composite score):
+   1. [q002] VinERP có bao nhiêu doanh nghiệp đang sử dụng?     score=0.558
+   2. [q017] VinTech được thành lập vào năm nào?                score=0.568
+   3. [q005] Chính sách hoàn tiền của VinTech áp dụng trong bao score=0.600
+   4. [q011] Tại sao VinTech lại đặt mục tiêu IPO vào Q3 2025?  score=0.616
+   5. [q044] VinERP có bao nhiêu doanh nghiệp đang sử dụng?     score=0.617
+   6. [q043] Doanh thu năm 2023 của VinTech là bao nhiêu?       score=0.641
+   7. [q050] Chính sách hoàn tiền của VinTech như thế nào?      score=0.685
+   8. [q038] VinCloud ra mắt vào năm nào?                       score=0.696
+   9. [q009] Tại sao VinTech sử dụng mã hóa AES-256 cho dữ liệu score=0.702
+  10. [q024] VinTech được thành lập vào năm nào và bởi ai?      score=0.713
+
+🗂️  FAILURE CLUSTERS:
+  hallucination_risk          0 questions (0.0%)
+  off_topic_risk              6 questions (12.0%)
+  retrieval_rank_risk        12 questions (24.0%)
+  missing_info_risk           5 questions (10.0%)
+  multi_failure              13 questions (26.0%)
+  good                       14 questions (28.0%)
+
+📈 PERFORMANCE BY QUESTION TYPE:
+
+  [simple] n=26
+    faithfulness              0.7230
+    answer_relevancy          0.7180
+    context_precision         0.7726
+    context_recall            0.7788
+
+  [multi_context] n=12
+    faithfulness              0.7983
+    answer_relevancy          0.7833
+    context_precision         0.7612
+    context_recall            0.7525
+
+  [reasoning] n=12
+    faithfulness              0.8182
+    answer_relevancy          0.7664
+    context_precision         0.7595
+    context_recall            0.7753
+
+💡 RECOMMENDATIONS:
+  → Faithfulness thấp: Tighten system prompt, thêm NLI guardrail
+  → Answer Relevancy thấp: Cải thiện prompt instruction về relevance
+============================================================

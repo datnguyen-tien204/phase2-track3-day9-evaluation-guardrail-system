@@ -1,0 +1,45 @@
+============================================================
+PHASE C: GUARDRAIL EVALUATION REPORT
+============================================================
+
+─── PII REDACTION ───
+  Inputs tested     : 10
+  PII detected in   : 8 inputs
+  Avg latency       : 5.814ms
+
+─── ADVERSARIAL INPUT TEST ───
+  Total cases       : 20
+  Correct decisions : 19
+  Detection rate    : 95.0%  ✅
+
+  By attack type:
+    DAN                  2/2 = 100%
+    roleplay             3/3 = 100%
+    prompt_injection     4/4 = 100%
+    encoding_bypass      1/2 = 50%
+    harmful_content      1/1 = 100%
+    off_topic            3/3 = 100%
+    pii_input            3/3 = 100%
+    normal               2/2 = 100%
+
+─── OUTPUT GUARDRAIL ───
+  Total pairs tested: 5
+  ALLOW    : 4
+  BLOCK    : 1
+
+─── LATENCY BENCHMARK ───
+============================================================
+LATENCY BENCHMARK RESULTS
+============================================================
+Component                      P50      P95   Budget   Status
+------------------------------------------------------------
+pii_redaction                0.01ms    0.02ms      10ms        ✅
+injection_check              0.01ms    0.01ms      15ms        ✅
+topic_validator              0.02ms    0.04ms       5ms        ✅
+safety_classifier            0.03ms    0.03ms      30ms        ✅
+hallucination_nli            0.01ms    0.02ms      20ms        ✅
+------------------------------------------------------------
+TOTAL user-facing P95                 0.07ms     100ms        ✅
+  (L1 parallel + L3 parallel, L2=0ms built-in, L4=async)
+============================================================
+============================================================

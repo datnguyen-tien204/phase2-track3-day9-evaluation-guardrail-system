@@ -1,0 +1,11 @@
+id,question,run1_winner,run2_winner,winner_after_swap
+j001,Doanh thu VinTech năm 2023 là bao nhiêu?,A,B,tie
+j002,VinCloud có bao nhiêu gói dịch vụ?,B,B,B
+j003,Thời gian phản hồi support P1 của VinTech là bao lâu?,B,A,tie
+j004,VinTech có hỗ trợ ngôn ngữ lập trình nào?,A,A,A
+j005,Chính sách backup dữ liệu của VinTech như thế nào?,A,A,A
+j006,VinTech được thành lập năm nào?,B,B,B
+j007,Tỷ lệ nhân viên Engineering tại VinTech là bao nhiêu?,A,A,A
+j008,Phí hoàn tiền sau 30 ngày của VinTech là bao nhiêu?,A,A,A
+j009,VinTech có kế hoạch IPO không?,B,B,B
+j010,VinAI Platform hỗ trợ những framework nào?,A,A,A
